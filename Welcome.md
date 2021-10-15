@@ -1,4 +1,4 @@
-This is the online wiki for the poster project "Mapping Interconnections between Depression Symptoms, Anxiety Symptoms, and Gender Congruence among Transgender and Gender Diverse Adults: A Network Analysis" which is being presented at Association for Behavioral and Cognitive Therapies from November 18-21, 2021. 
+This is the online wiki for the poster titled "Mapping Interconnections between Depression Symptoms, Anxiety Symptoms, and Gender Congruence among Transgender and Gender Diverse Adults: A Network Analysis" which is being presented at Association for Behavioral and Cognitive Therapies from November 18-21, 2021. 
 
 [Please follow this link to access a PDF version of the poster](https://1drv.ms/b/s!AoqfIQO1zvprhYQkY6dPgC3TiI3i4A)
 
