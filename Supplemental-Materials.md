@@ -1,2 +1,5 @@
-# Methods of Network Analysis
-These are the methods
+# Post-Hoc Stability Analysis
+
+#Expected Influence
+
+#Centrality
