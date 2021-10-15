@@ -1,5 +1,5 @@
-# Post-Hoc Stability Analysis
+# Post-Hoc Edge-Weight Accuracy
 
-# Expected Influence
+# Post-Hoc Centrality Stability
 
-# Centrality
+
