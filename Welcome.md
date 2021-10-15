@@ -2,3 +2,5 @@ This is the online wiki for the poster project "Mapping Interconnections between
 
 Special thanks to Eric Phillips, who was essential in further developing my understanding of network analysis and for double checking all of my code, results, and conclusions. 
 
+[Please follow this link to access a digital PDF version of the poster] (https://1drv.ms/b/s!AoqfIQO1zvprhYQkY6dPgC3TiI3i4A)
+
