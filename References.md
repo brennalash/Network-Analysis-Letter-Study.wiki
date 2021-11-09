@@ -1,6 +1,7 @@
 # Introduction
 
 Valentine, S. E., & Shipherd, J. C. (2018). A systematic review of social stress and mental health among transgender and gender non-conforming people in the United States. Clinical Psychology Review, 66, 24-38.
+
 McNally, R. J. (2016). Can network analysis transform psychopathology?. Behaviour Research and Therapy, 86, 95-104.
 # Methods
 
